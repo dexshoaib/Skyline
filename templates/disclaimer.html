@@ -1,0 +1,94 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Disclaimer | Skyline Tours & Travels</title>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@600;700&family=Hanken+Grotesk:wght@400;600;700&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <style>
+        :root {
+            --primary: #162839;
+            --secondary: #fc8f34;
+            --background: #f7f9ff;
+            --text-dark: #0c1d2b;
+            --text-muted: #43474c;
+            --card-bg: rgba(255, 255, 255, 0.75);
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Hanken Grotesk', sans-serif;
+            background-color: var(--background);
+            color: var(--text-dark);
+            line-height: 1.6;
+            padding-top: 80px;
+        }
+        .container { max-width: 800px; margin: 0 auto; padding: 20px; }
+        
+        .navbar {
+            position: fixed; top: 0; left: 0; width: 100%; height: 70px;
+            background: var(--card-bg); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 0 4%; border-bottom: 1px solid rgba(22, 40, 57, 0.1); z-index: 100;
+        }
+        .nav-logo {
+            font-family: 'Source Serif 4', serif; font-size: 24px; font-weight: 700;
+            color: var(--primary); display: flex; align-items: center; gap: 8px; text-decoration: none;
+        }
+        .nav-back-btn {
+            background-color: var(--primary); color: #ffffff; padding: 10px 20px;
+            border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 14px;
+            display: inline-flex; align-items: center; gap: 6px;
+        }
+
+        .content-sheet {
+            background-color: #ffffff; border: 1px solid rgba(116, 119, 125, 0.15);
+            border-radius: 24px; padding: 40px; box-shadow: 0 4px 20px rgba(12, 29, 43, 0.04);
+        }
+        .alert-icon-wrapper {
+            width: 56px; height: 56px; bg-color: rgba(252, 143, 52, 0.1);
+            background: rgba(252, 143, 52, 0.1); text-color: var(--secondary);
+            color: var(--secondary); rounded-radius: 12px; border-radius: 16px;
+            display: flex; align-items: center; justify-content: center; margin-bottom: 20px;
+        }
+        h1 {
+            font-family: 'Source Serif 4', serif; font-size: 36px;
+            color: var(--primary); margin-bottom: 20px;
+        }
+        h2 {
+            font-family: 'Source Serif 4', serif; font-size: 20px;
+            color: var(--primary); margin-top: 24px; margin-bottom: 10px;
+        }
+        p { color: var(--text-muted); font-size: 15px; margin-bottom: 16px; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="{% url 'home' %}" class="nav-logo">
+            <span class="material-symbols-outlined">landscape</span> Skyline
+        </a>
+        <a href="{% url 'home' %}" class="nav-back-btn">
+            <span class="material-symbols-outlined" style="font-size:18px;">arrow_back</span> Return Home
+        </a>
+    </nav>
+
+    <main class="container">
+        <div class="content-sheet">
+            <div class="alert-icon-wrapper">
+                <span class="material-symbols-outlined" style="font-size: 32px;">warning</span>
+            </div>
+            <h1>Operational Disclaimer</h1>
+            
+            <p>All structural travel data, fiscal rate estimators, and accommodation descriptions listed across our layouts are compiled for standard descriptive metrics only.</p>
+            
+            <h2>1. Rate &amp; Price Variances</h2>
+            <p>Himalayan logistics are subject to sharp environmental and seasonal realignments. Vehicle permissions, Sikkim permit permissions, and mountain pass transits can change based on real-time weather safety regulations. Rates computed during stable baseline calculations can fluctuate based on localized operator realities.</p>
+
+            <h2>2. Third-Party Allocations</h2>
+            <p>While Skyline operates verified vehicle networks and accommodation layers, external conditions managed by railways, commercial air fleets, or regional hotel administrations remain outside our direct systemic jurisdiction.</p>
+        </div>
+    </main>
+
+</body>
+</html>

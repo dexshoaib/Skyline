@@ -1,0 +1,98 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Privacy Policy | Skyline Tours & Travels</title>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@600;700&family=Hanken+Grotesk:wght@400;600;700&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <style>
+        :root {
+            var(--primary): #162839;
+            --primary: #162839;
+            --secondary: #fc8f34;
+            --background: #f7f9ff;
+            --text-dark: #0c1d2b;
+            --text-muted: #43474c;
+            --card-bg: rgba(255, 255, 255, 0.75);
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Hanken Grotesk', sans-serif;
+            background-color: var(--background);
+            color: var(--text-dark);
+            line-height: 1.6;
+            padding-top: 80px;
+        }
+        .container { max-width: 800px; margin: 0 auto; padding: 20px; }
+        
+        .navbar {
+            position: fixed; top: 0; left: 0; width: 100%; height: 70px;
+            background: var(--card-bg); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 0 4%; border-bottom: 1px solid rgba(22, 40, 57, 0.1); z-index: 100;
+        }
+        .nav-logo {
+            font-family: 'Source Serif 4', serif; font-size: 24px; font-weight: 700;
+            color: var(--primary); display: flex; align-items: center; gap: 8px; text-decoration: none;
+        }
+        .nav-back-btn {
+            background-color: var(--primary); color: #ffffff; padding: 10px 20px;
+            border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 14px;
+            display: inline-flex; align-items: center; gap: 6px;
+        }
+
+        .content-sheet {
+            background-color: #ffffff; border: 1px solid rgba(116, 119, 125, 0.15);
+            border-radius: 24px; padding: 40px; box-shadow: 0 4px 20px rgba(12, 29, 43, 0.04);
+        }
+        h1 {
+            font-family: 'Source Serif 4', serif; font-size: 36px;
+            color: var(--primary); margin-bottom: 12px;
+        }
+        .timestamp {
+            color: var(--secondary); font-size: 12px; text-transform: uppercase;
+            font-weight: 700; letter-spacing: 1px; margin-bottom: 30px; display: block;
+        }
+        h2 {
+            font-family: 'Source Serif 4', serif; font-size: 22px;
+            color: var(--primary); margin-top: 30px; margin-bottom: 12px;
+        }
+        p { color: var(--text-muted); font-size: 15px; margin-bottom: 16px; }
+        ul { margin-left: 20px; margin-bottom: 20px; color: var(--text-muted); font-size: 15px; }
+        li { margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="{% url 'home' %}" class="nav-logo">
+            <span class="material-symbols-outlined">landscape</span> Skyline
+        </a>
+        <a href="{% url 'home' %}" class="nav-back-btn">
+            <span class="material-symbols-outlined" style="font-size:18px;">arrow_back</span> Return Home
+        </a>
+    </nav>
+
+    <main class="container">
+        <div class="content-sheet">
+            <h1>Privacy Policy</h1>
+            <span class="timestamp">Last Updated: June 2026</span>
+            
+            <p>At Skyline Tours &amp; Travels, we treat your system metadata and personal metrics with complete integrity. This documentation explains how our backend systems compile and secure your properties when you execute communication form inquiries.</p>
+            
+            <h2>1. Information We Collect</h2>
+            <p>When you trigger our structural database forms, we log the parameters required to successfully engineer your itinerary routing:</p>
+            <ul>
+                <li>Identity Metrics (Full Name)</li>
+                <li>Communication Paths (WhatsApp / Phone Number)</li>
+                <li>Transit Parameters (Origin point, destination targets, and active target travel dates)</li>
+            </ul>
+
+            <h2>2. Data Utilization Models</h2>
+            <p>Your inputs are restricted exclusively to executing personalized mountain transit calculations. We do not distribute database components to external advertising aggregators or non-affiliated third parties under any framework.</p>
+        </div>
+    </main>
+
+</body>
+</html>
